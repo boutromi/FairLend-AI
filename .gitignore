@@ -1,0 +1,16 @@
+# Private/local datasets and generated row-level records
+Loan_Default.csv
+cleaned_dataset.csv
+*.parquet
+*.pkl
+*.joblib
+*.model
+.env
+.env.*
+.venv/
+venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+capstone_outputs/
+*_rerun.ipynb
