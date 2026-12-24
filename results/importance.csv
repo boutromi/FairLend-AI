@@ -1,0 +1,23 @@
+,Gain importance
+co-applicant_credit_type,0.1746861
+lump_sum_payment,0.12777832
+loan_type,0.10858756
+term,0.084078714
+Neg_ammortization,0.07742651
+dtir1,0.06990106
+loan_purpose,0.06081462
+Credit_Worthiness,0.04867962
+submission_of_application,0.046070937
+approv_in_adv,0.024312027
+income,0.024121521
+interest_only,0.024076864
+business_or_commercial,0.023888428
+loan_limit,0.023183217
+occupancy_type,0.022096548
+total_units,0.018693376
+Region,0.018555216
+open_credit,0.014963995
+loan_amount,0.008085397
+Secured_by,0.0
+Security_Type,0.0
+construction_type,0.0

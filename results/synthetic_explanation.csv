@@ -1,0 +1,23 @@
+Feature,Contribution to log-odds,Magnitude
+co-applicant_credit_type,-1.2587214,1.2587214
+dtir1,0.7894732,0.7894732
+income,-0.47337666,0.47337666
+submission_of_application,0.1975019,0.1975019
+Neg_ammortization,-0.12689295,0.12689295
+Region,-0.09918974,0.09918974
+loan_purpose,0.06432844,0.06432844
+lump_sum_payment,-0.0615767,0.0615767
+loan_limit,-0.027292073,0.027292073
+occupancy_type,-0.025079168,0.025079168
+interest_only,-0.02153464,0.02153464
+loan_amount,0.017475959,0.017475959
+business_or_commercial,-0.016323736,0.016323736
+approv_in_adv,0.009579379,0.009579379
+total_units,-0.007954196,0.007954196
+loan_type,0.0073495125,0.0073495125
+term,-0.0029638375,0.0029638375
+Credit_Worthiness,0.0022017437,0.0022017437
+open_credit,0.0010222264,0.0010222264
+Secured_by,0.0,0.0
+Security_Type,0.0,0.0
+construction_type,0.0,0.0

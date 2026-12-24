@@ -1,0 +1,4 @@
+Variable,Median,Lower,Upper,Capped
+loan_amount,296500.0,-163500.0,796500.0,1142
+income,5760.0,-2820.0,14940.0,4602
+dtir1,39.0,16.5,60.5,3326
